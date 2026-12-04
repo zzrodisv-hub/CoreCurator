@@ -1,0 +1,11 @@
+# CoreCutrator configuration
+menu-title: "&8Curator &7» &f"
+
+messages:
+  no-permission: "&cУ вас нет прав на использование этой команды."
+  no-permission-grant: "&cУ вас нет прав на выдачу этой привилегии."
+  usage: "&cИспользование: /curator <ник>"
+  player-not-found: "&cИгрок с таким ником не найден."
+  no-luckperms: "&cLuckPerms не найден на сервере, выдача невозможна."
+  granted-to-staff: "&aВы выдали &f%player% &aпривилегию %privilege%&a."
+  granted-to-target: "&aВам выдана привилегия %privilege%&a!"

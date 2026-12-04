@@ -1,0 +1,57 @@
+name: CoreCutrator
+version: '1.0.0'
+main: com.corecutrator.plugin.CoreCutrator
+api-version: '1.21'
+description: Plugin for granting curator/staff privileges via a GUI menu
+author: YourName
+softdepend: [LuckPerms]
+
+commands:
+  curator:
+    description: Open the curator privilege menu for a player
+    usage: /curator <nick>
+    permission: corecutrator.use
+
+permissions:
+  corecutrator.use:
+    description: Allows using /curator command
+    default: op
+  corecutrator.grant.*:
+    description: Allows granting any privilege
+    default: op
+  corecutrator.grant.helper:
+    description: Allows granting Helper
+    default: op
+  corecutrator.grant.ml.moder:
+    description: Allows granting ML Moder
+    default: op
+  corecutrator.grant.moder:
+    description: Allows granting Moder
+    default: op
+  corecutrator.grant.st.moder:
+    description: Allows granting St.Moder
+    default: op
+  corecutrator.grant.gl.moder:
+    description: Allows granting Gl.Moder
+    default: op
+  corecutrator.grant.yt+:
+    description: Allows granting YT+
+    default: op
+  corecutrator.grant.yt:
+    description: Allows granting YT
+    default: op
+  corecutrator.grant.media:
+    description: Allows granting Media
+    default: op
+  corecutrator.grant.media+:
+    description: Allows granting Media+
+    default: op
+  corecutrator.grant.admin:
+    description: Allows granting Admin
+    default: op
+  corecutrator.grant.ml.admin:
+    description: Allows granting ML Admin
+    default: op
+  corecutrator.grant.author:
+    description: Allows granting Author
+    default: op
