@@ -20,10 +20,6 @@
             <id>papermc</id>
             <url>https://repo.papermc.io/repository/maven-public/</url>
         </repository>
-        <repository>
-            <id>luckperms</id>
-            <url>https://repo.luckperms.net/</url>
-        </repository>
     </repositories>
 
     <dependencies>
@@ -35,7 +31,7 @@
             <scope>provided</scope>
         </dependency>
 
-        <!-- LuckPerms API, used to add players to permission groups -->
+        <!-- LuckPerms API is published on Maven Central, no extra repository needed -->
         <dependency>
             <groupId>net.luckperms</groupId>
             <artifactId>api</artifactId>
